@@ -39,3 +39,9 @@ body {
     --tw-text-opacity: 1;
     background: rgb(26 115 232 / var(--tw-text-opacity));
 }
+
+.swiper-pagination {
+  position: relative !important; /* move out of absolute positioning */
+  margin-top: 1rem;              /* push dots below the slider */
+  text-align: center;            /* center them horizontally */
+}

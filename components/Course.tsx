@@ -52,9 +52,9 @@ function Card({ url, heading, desc }: CardItem) {
 
 export default function ResponsivePage() {
   return (
-    <div className="w-full max-w-[1200px] mx-auto px-4 py-8 scroll-mt-28">
-      <div className="text-center mx-2">
-        <h2 className="text-2xl sm:text-4xl font-bold text-gray-900 leading-tight">
+    <div className="w-full max-w-[1200px] mx-auto py-8 scroll-mt-28 mt-16">
+      <div className="text-center mx-2 my-10">
+        <h2 className="text-xl sm:text-4xl font-bold text-gray-900 leading-tight">
           Tailored {" "} <span className="text-blue-500 font-bold">Course Segmentation</span>
         </h2>
         <p className="text-sm sm:text-lg text-gray-700 mt-3 m-auto">
@@ -65,12 +65,13 @@ export default function ResponsivePage() {
       </div>
 
       {/* Mobile: Carousel with dots */}
-      <div className="block sm:hidden">
+      <div className="block sm:hidden mt-10">
         <Swiper
           spaceBetween={20}
           slidesPerView={1}
           pagination={{ clickable: true }}
           modules={[Pagination]}
+          className="pb-10" // add padding-bottom so dots have space
         >
           {items.map((item) => (
             <SwiperSlide key={item.id}>
