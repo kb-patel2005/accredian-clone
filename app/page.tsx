@@ -1,45 +1,29 @@
-"use client"
+import Application from "@/components/Application";
+import type { Metadata } from "next";
 
-import Navbar from "@/components/Navbar";
-import Image from "next/image";
-import HomeCard from "@/components/HomeCard";
-import OurTrackSection from "@/components/OurTrackSection";
-import Clients from "@/components/Clients";
-import Edge from "@/components/Edge";
-import Expertise from "@/components/Expertise";
-import Course from "@/components/Course";
-import WhoJoin from "@/components/WhoJoin";
-import CatFrameWork from "@/components/CatFrameWork";
-import TrainingStepsPage from "@/components/TrainingStepPage";
-import FAQPage from "@/components/FAQPage";
-import TestimonialCard from "@/components/TestimonialCard";
-import CTASection from "@/components/CTASection";
-import Footer from "@/components/Footer";
-import ContactForm from "@/components/ContactForm";
-import { useState } from "react";
+export const metadata: Metadata = {
+  title: "Accredian Clone | Krish Patel",
+  description:
+    "Accredian provides industry-specific, customizable training programs tailored to meet your organization's unique needs, covering domains like leadership, tech, data, and fintech.",
+  openGraph: {
+    title: "Accredian Clone | Krish Patel",
+    description:
+      "Accredian provides industry-specific, customizable training programs tailored to meet your organization's unique needs, covering domains like leadership, tech, data, and fintech.",
+    url: "https://your-vercel-link.vercel.app",
+    images: ["https://your-vercel-link.vercel.app/preview.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Accredian Clone | Krish Patel",
+    description:
+      "Accredian provides industry-specific, customizable training programs tailored to meet your organization's unique needs, covering domains like leadership, tech, data, and fintech.",
+    images: ["https://your-vercel-link.vercel.app/preview.png"],
+  },
+  alternates: {
+    canonical: "https://your-vercel-link.vercel.app",
+  },
+};
 
-export default function Home() {
-  const [open, setOpen] = useState(false);
-  const a = () =>{setOpen(false)}
-  return (
-    <>
-    <Navbar />
-    <div className="mt-28">
-    <HomeCard formFunction={ setOpen}/>
-    <OurTrackSection/>
-    <Clients/>
-    <Edge/>
-    <Expertise/>
-    <Course/>
-    <WhoJoin/>
-    <CatFrameWork/>
-    <TrainingStepsPage/>
-    <FAQPage formFunction={ setOpen}/>
-    <TestimonialCard/>
-    <CTASection formFunction={ setOpen}/>
-    <Footer formFunction={ setOpen}/>
-    {open && <ContactForm onClose={a}/>}
-    </div>
-    </>
-  );
+export default function Page() {
+  return <Application/>
 }
