@@ -38,7 +38,7 @@ function Cards({ icon, heading, desc }: { icon: React.ReactNode; heading: string
 
 export default function WhoJoin() {
   return (
-    <div className="scroll-mt-28 w-full max-w-[1200px] mx-auto mt-12 sm:mt-28 p-16 bg-universal sm:rounded-lg  bg-indigo-600 flex flex-wrap text-white justify-between">
+    <section className="scroll-mt-28 w-full max-w-[1200px] mx-auto mt-12 sm:mt-28 p-16 bg-universal sm:rounded-lg  bg-indigo-600 flex flex-wrap text-white justify-between">
       {/* Heading */}
       <div className="w-full sm:w-2/5">
         <h4 className="text-lg sm:text-xl font-medium">Who Should Join?</h4>
@@ -57,6 +57,6 @@ export default function WhoJoin() {
           <Cards key={i} icon={item.icon} heading={item.heading} desc={item.desc} />
         ))}
       </div>
-    </div>
+    </section>
   );
 }

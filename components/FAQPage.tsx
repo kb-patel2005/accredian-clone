@@ -79,7 +79,7 @@ export default function FAQPage({ formFunction }: HomeCardProps) {
     const [activeCategory, setActiveCategory] = useState("Miscellaneous");
 
     return (
-        <div
+        <section
             id="faqs"
             className="w-full flex justify-center mt-16 md:py-12 xl:px-12 px-4 scroll-mt-28"
         >
@@ -128,6 +128,6 @@ export default function FAQPage({ formFunction }: HomeCardProps) {
                     </button>
                 </div>
             </div>
-        </div>
+        </section>
     );
 }

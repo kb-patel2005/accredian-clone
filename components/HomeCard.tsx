@@ -29,7 +29,7 @@ function Services({ support }: { support: string }) {
 
 export default function HomeCard({formFunction}:HomeCardProps) {
   return (
-    <div id='home' className="flex flex-col-reverse lg:flex-row max-w-[1200px] mx-auto my-10 rounded-2xl shadow-2xl items-center justify-between gap-6 scroll-mt-28">
+    <section id='home' className="flex flex-col-reverse lg:flex-row max-w-[1200px] mx-auto my-10 rounded-2xl shadow-2xl items-center justify-between gap-6 scroll-mt-28">
       
       <div className="w-full lg:w-2/3 px-12 py-6">
         <h1 className="text-2xl sm:text-[52px] font-bold text-gray-900 leading-tight">
@@ -62,7 +62,7 @@ export default function HomeCard({formFunction}:HomeCardProps) {
           className="h-auto w-full"
         />
       </div>
-    </div>
+    </section>
 
   )
 }

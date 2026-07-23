@@ -51,7 +51,7 @@ const SingleStepCarousel = () => {
   const dotsCount = Math.ceil(items.length / itemsPerView);
 
   return (
-    <div id="testimonials" className="scroll-mt-28 w-full max-w-[1200px] mx-auto px-4 py-8">
+    <section id="testimonials" className="scroll-mt-28 w-full max-w-[1200px] mx-auto px-4 py-8">
       {/* Heading */}
       <div className="text-center mx-2 my-24">
         <h2 className="text-4xl font-bold text-gray-900 leading-tight">
@@ -101,7 +101,7 @@ const SingleStepCarousel = () => {
           />
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 

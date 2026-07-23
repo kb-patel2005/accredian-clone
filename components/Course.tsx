@@ -44,7 +44,7 @@ function Card({ url, heading, desc }: CardItem) {
   return (
     <div className="bg-white rounded-lg shadow-lg border border-gray-300">
       <img src={url} alt={heading} className="w-full h-40 object-cover rounded-t-lg mb-4" />
-      <h4 className="text-2xl font-semibold text-universal px-6">{heading}</h4>
+      <h4 className="text-2xl font-semibold text-universal px-6 mb-4">{heading}</h4>
       <p className="text-gray-600 hidden sm:block mt-2 text-sm px-6 pb-6">{desc}</p>
     </div>
   );
@@ -53,9 +53,16 @@ function Card({ url, heading, desc }: CardItem) {
 export default function ResponsivePage() {
   return (
     <div className="w-full max-w-[1200px] mx-auto px-4 py-8 scroll-mt-28">
-      <h2 className="text-3xl font-bold text-gray-900 text-center mb-8">
-        Responsive Cards Section
-      </h2>
+      <div className="text-center mx-2">
+        <h2 className="text-2xl sm:text-4xl font-bold text-gray-900 leading-tight">
+          Tailored {" "} <span className="text-blue-500 font-bold">Course Segmentation</span>
+        </h2>
+        <p className="text-sm sm:text-lg text-gray-700 mt-3 m-auto">
+          Explore {" "}
+          <span className="text-blue-500 font-bold"> Custom-fit Courses</span>
+          {" "} Designed to Address Every Professional Focus
+        </p>
+      </div>
 
       {/* Mobile: Carousel with dots */}
       <div className="block sm:hidden">

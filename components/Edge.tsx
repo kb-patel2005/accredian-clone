@@ -2,7 +2,7 @@ import React from 'react'
 
 export default function Edge() {
     return (
-        <div id='accredianEdge' className='w-full max-w-[1000px] mx-auto mt-24 scroll-mt-28'>
+        <section id='accredianEdge' className='w-full max-w-[1000px] mx-auto mt-24 scroll-mt-28'>
             <div className="text-center mx-2">
                 <h2 className="text-2xl sm:text-4xl font-bold text-gray-900 leading-tight">
                     The <span className="text-blue-500 font-bold">Accredian Edge</span>
@@ -31,6 +31,6 @@ export default function Edge() {
                     />
                 </div>
             </div>
-        </div>
+        </section>
     )
 }

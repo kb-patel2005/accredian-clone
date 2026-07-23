@@ -63,7 +63,7 @@ export default function TrainingStepsPage() {
   ];
 
   return (
-    <div id="howItWorks" className="flex flex-col items-center justify-center px-4 sm:px-6 lg:px-10 mt-12 sm:mt-28 scroll-mt-28">
+    <section id="howItWorks" className="flex flex-col items-center justify-center px-4 sm:px-6 lg:px-10 mt-12 sm:mt-28 scroll-mt-28">
       {/* Section Heading */}
       <div className="text-center mb-12">
         <h2 className="text-2xl sm:text-4xl font-bold text-gray-900">
@@ -86,6 +86,6 @@ export default function TrainingStepsPage() {
           />
         ))}
       </div>
-    </div>
+    </section>
   );
 }
